@@ -1,0 +1,140 @@
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  background: #0a0a1a;
+  color: #ffffff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* =========================
+   КОНТЕЙНЕР (ЦЕНТР САЙТА)
+========================= */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* =========================
+   ШАПКА
+========================= */
+.card {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px 25px;
+
+  background: rgba(20, 20, 40, 0.8);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 14px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.card h2 {
+  margin-right: auto;
+  color: #a78bfa;
+}
+
+/* =========================
+   КНОПКИ
+========================= */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+
+  background: rgba(99, 102, 241, 0.2);
+  color: #e5e7eb;
+
+  text-decoration: none;
+  border-radius: 30px;
+
+  border: 1px solid rgba(99, 102, 241, 0.3);
+
+  transition: 0.25s;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   ТЕКСТ
+========================= */
+h1,
+h2,
+h3 {
+  margin: 20px 0;
+}
+
+p,
+li {
+  line-height: 1.7;
+  color: #e5e7eb;
+}
+
+/* =========================
+   КАРТОЧКИ
+========================= */
+.game-description,
+.review-item,
+.news-item,
+.review-form {
+  max-width: 900px;
+  margin: 20px auto;
+
+  background: rgba(20, 20, 40, 0.7);
+  backdrop-filter: blur(8px);
+
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 16px;
+
+  padding: 20px;
+}
+
+/* =========================
+   СНЕГ CANVAS
+========================= */
+#fx {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* =========================
+   АНИМАЦИЯ ПОЯВЛЕНИЯ
+========================= */
+.container>* {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

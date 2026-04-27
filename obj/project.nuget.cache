@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "64RXsuG6m0o=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\folad\\Desktop\\learn\\project\\site\\GameWebServer\\GameWebServer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\folad\\.nuget\\packages\\microsoft.data.sqlite\\10.0.6\\microsoft.data.sqlite.10.0.6.nupkg.sha512",
+    "C:\\Users\\folad\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.6\\microsoft.data.sqlite.core.10.0.6.nupkg.sha512",
+    "C:\\Users\\folad\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.11\\sqlitepclraw.bundle_e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\folad\\.nuget\\packages\\sqlitepclraw.core\\2.1.11\\sqlitepclraw.core.2.1.11.nupkg.sha512",
+    "C:\\Users\\folad\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.11\\sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\folad\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.11\\sqlitepclraw.provider.e_sqlite3.2.1.11.nupkg.sha512"
+  ],
+  "logs": []
+}

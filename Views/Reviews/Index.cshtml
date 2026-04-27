@@ -1,0 +1,27 @@
+@model List<GameWebServer.Models.Review>
+
+<h1>Отзывы</h1>
+
+<form method="post" action="/Reviews/Add" class="card">
+    <input name="Name" placeholder="Имя" />
+    <textarea name="Text" placeholder="Отзыв"></textarea>
+
+    <select name="Stars">
+        <option value="5">★★★★★</option>
+        <option value="4">★★★★</option>
+        <option value="3">★★★</option>
+        <option value="2">★★</option>
+        <option value="1">★</option>
+    </select>
+
+    <button type="submit" class="btn">Отправить</button>
+</form>
+
+@foreach (var r in Model)
+{
+    <div class="card">
+        <b>@r.Name</b>
+        <div>@(new string('★', r.Stars))</div>
+        <p>@r.Text</p>
+    </div>
+}
