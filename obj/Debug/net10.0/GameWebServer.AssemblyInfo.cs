@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GameWebServer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7dec3f1bbba7e6b21c361314f9980c994df2025d")]
 [assembly: System.Reflection.AssemblyProductAttribute("GameWebServer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GameWebServer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
